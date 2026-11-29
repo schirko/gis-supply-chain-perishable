@@ -1,0 +1,17 @@
+# SHA-256 checksums of the files this project downloads (not committed to git).
+# Check them with:  python -m src.verify_data
+# Recorded 2026-11-28 from the working copy.
+548358969090d629b41888f5fe664ac31b7203dfd849f7c1ef820ac055b62191  7  external/ne_10m_admin_1_states_provinces/ne_10m_admin_1_states_provinces.VERSION.txt
+3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824  5  external/ne_10m_admin_1_states_provinces/ne_10m_admin_1_states_provinces.cpg
+445a8a9bea889634faf0af18081830df0b05b8471fc6af8dc42aecdd7a71bba1  15161514  external/ne_10m_admin_1_states_provinces/ne_10m_admin_1_states_provinces.dbf
+a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4  145  external/ne_10m_admin_1_states_provinces/ne_10m_admin_1_states_provinces.prj
+c6f5c8b4b1320d9417033762419c6df1eb423989cd880fba78ea0b1e3522cbe4  20998780  external/ne_10m_admin_1_states_provinces/ne_10m_admin_1_states_provinces.shp
+37a9e2bc79ed31d3bdea3cb62d928f77281a1c88d645cd33430231c75dbcf350  36868  external/ne_10m_admin_1_states_provinces/ne_10m_admin_1_states_provinces.shx
+2ef63aa37f2efe58231eea93fdbdefbff209297911a25553b8006e8d902dca02  8874  raw/perishable food supply chain.xlsx
+81a183d6c4d691b57f84a0fde6bbf734a5b3c36a74b97378bf33a592648e2999  22309  raw/store-sales-time-series-forecasting/holidays_events.csv
+944b23b857580f9d804399346fd3ed69bffcb7facfd98c55fdb408b8d057cca7  20580  raw/store-sales-time-series-forecasting/oil.csv
+17505ec561d9bc64a3c10c3eb00474becf162d9053cebf014a58a6c82ed530c4  342153  raw/store-sales-time-series-forecasting/sample_submission.csv
+af503b2bce11d7906d249f81cc0598f10e2addcc9f6c59aa2d95c9f2652c296b  1387  raw/store-sales-time-series-forecasting/stores.csv
+087ec1ecec76dbba9ea2adb48b8b2fd527c7c59adb82b0dfb9f6f82739400d26  1022269  raw/store-sales-time-series-forecasting/test.csv
+99a1b7f4241821df10fa71f23abdd71c634f71f901e3cab1400c0f0c583f862c  121800373  raw/store-sales-time-series-forecasting/train.csv
+e116384a6981af74932832436aa2f6a43121f77ca81accc44e3a5160158ca03c  1552637  raw/store-sales-time-series-forecasting/transactions.csv

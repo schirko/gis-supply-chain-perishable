@@ -89,3 +89,12 @@ What was chosen, what was rejected, and why. Newest entries at the bottom. Each 
 - **Test result (scored once, ratios from all validation days):** the 80% range held 90.6% of test days (5.4% below, 4.0% above, average width 19.6% of forecast); 90% range 96.9%; 50% range 62.5%. By warehouse (80% range): Quito 96.4%, Guayaquil 92.9%, Cuenca 89.3%, Santo Domingo 83.9%.
 - **Limits:** the test weeks were easier than the validation weeks, so the ranges are cautious; the pooled range is tight for small warehouses; one-day-ahead with actual lags; no Mother's Day, May 1 or year-end in the test window.
 - **Next:** the stocking rule needs an assumed cost of a stockout versus a unit of waste, since the data has no prices or margins.
+
+## 14. Disaster recovery runbook (2026-11-28)
+- **Chosen:** one runbook, `docs/DISASTER_RECOVERY.md`, that rebuilds the project from nothing: the code, the Python environment, the data, every result, the project page and (from Milestone 6) the app on the VPS. Each step has a "done when" check. The notebook results have expected numbers, so a rebuild can be compared with the original.
+- **Data proof:** `data/CHECKSUMS.txt` records the SHA-256 and size of every downloaded file (Kaggle and Natural Earth), and `python -m src.verify_data` checks a restored or re-downloaded copy against it. The downloaded files are not committed, so this is how we know a rebuild uses the same data.
+- **Environment proof:** `.python-version` and `requirements-lock.txt` (from `pip freeze`) record the exact versions. `requirements.txt` stays as the readable, unpinned list.
+- **Out of scope:** the provider accounts themselves (OVHcloud, Coolify, Neon, GitHub) and the Schirko portfolio, which has its own guide.
+- **Rule:** the runbook is updated in the same commit as any change it describes (its section 7 lists the triggers), and a test restore is done at least once per milestone.
+- **Public repo:** the runbook names secrets and servers but never holds their values.
+

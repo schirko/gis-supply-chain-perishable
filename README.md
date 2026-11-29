@@ -70,6 +70,8 @@ jupyter notebook
 
 Open `notebooks/01_data_audit.ipynb` to begin.
 
+To rebuild everything from scratch (environment, data with checksum checks, all results, the project page and later the app on the VPS), follow `docs/DISASTER_RECOVERY.md`.
+
 ## Build the project page
 
 The public page is generated, not hand-written. Before building, open each notebook, choose Run All and save (Ctrl+S) so the outputs are in the file.
